@@ -1,0 +1,11 @@
+{
+  "name": "pixora-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pixora storefront with a real one-time-code login server",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node selftest.js"
+  },
+  "engines": { "node": ">=18" }
+}
